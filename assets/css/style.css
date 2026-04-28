@@ -1,0 +1,206 @@
+/* ============================================================
+   style.css – Projeto: Descubra seu Signo
+   Disciplina: Programação Web | Unidade 4 – Seção 4.3
+   ============================================================ */
+
+/* ── Importa fonte do Google ── */
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;600;700&display=swap');
+
+/* ── Reset e base ── */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Raleway', sans-serif;
+    background: #0f0c29;
+    background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
+    min-height: 100vh;
+    color: #f0f0f0;
+}
+
+/* ── Navbar ── */
+.navbar-custom {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.navbar-brand {
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #fff !important;
+}
+
+/* ============================================================
+   PÁGINA INICIAL – Formulário
+   ============================================================ */
+
+.form-card {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    border-radius: 20px;
+    color: #fff;
+}
+
+.icon-star {
+    font-size: 3.5rem;
+    color: #a78bfa;
+    text-shadow: 0 0 20px rgba(167, 139, 250, 0.6);
+}
+
+.card-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #fff;
+}
+
+.divider {
+    border-color: rgba(167, 139, 250, 0.4);
+    margin: 1rem auto;
+    width: 60%;
+}
+
+.label-custom {
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #c4b5fd;
+    text-transform: uppercase;
+}
+
+.input-custom {
+    background: rgba(255, 255, 255, 0.1) !important;
+    border: 1px solid rgba(167, 139, 250, 0.4) !important;
+    border-radius: 10px !important;
+    color: #fff !important;
+    font-size: 1.1rem;
+    padding: 0.75rem;
+    transition: all 0.3s ease;
+}
+
+.input-custom::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.input-custom:focus {
+    background: rgba(255, 255, 255, 0.15) !important;
+    border-color: #a78bfa !important;
+    box-shadow: 0 0 0 0.25rem rgba(167, 139, 250, 0.25) !important;
+    color: #fff !important;
+}
+
+.btn-descubrir {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    padding: 0.75rem;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+.btn-descubrir:hover {
+    background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.5);
+}
+
+/* ============================================================
+   PÁGINA DE RESULTADO
+   ============================================================ */
+
+.result-card {
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 24px;
+    padding: 3rem;
+}
+
+.result-icon {
+    font-size: 4rem;
+    color: #a78bfa;
+    text-shadow: 0 0 30px rgba(167, 139, 250, 0.7);
+    animation: pulse-glow 2s ease-in-out infinite;
+}
+
+@keyframes pulse-glow {
+    0%, 100% { text-shadow: 0 0 20px rgba(167, 139, 250, 0.5); }
+    50%       { text-shadow: 0 0 40px rgba(167, 139, 250, 0.9); }
+}
+
+.result-title {
+    font-size: 3.5rem;
+    font-weight: 300;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: #fff;
+    margin-bottom: 1.5rem;
+}
+
+.result-badges {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.badge {
+    font-size: 0.8rem;
+    font-weight: 500;
+    padding: 0.5rem 0.9rem;
+    border-radius: 20px;
+    letter-spacing: 0.5px;
+}
+
+.badge-elemento {
+    background: rgba(167, 139, 250, 0.25);
+    color: #c4b5fd;
+    border: 1px solid rgba(167, 139, 250, 0.35);
+}
+
+.badge-planeta {
+    background: rgba(96, 165, 250, 0.2);
+    color: #93c5fd;
+    border: 1px solid rgba(96, 165, 250, 0.3);
+}
+
+.badge-data {
+    background: rgba(52, 211, 153, 0.2);
+    color: #6ee7b7;
+    border: 1px solid rgba(52, 211, 153, 0.3);
+}
+
+.result-descricao {
+    font-size: 0.95rem;
+    font-weight: 300;
+    letter-spacing: 0.05em;
+    line-height: 1.9;
+    color: rgba(255, 255, 255, 0.75);
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.btn-voltar {
+    background: transparent;
+    border: 1px solid rgba(167, 139, 250, 0.5);
+    color: #c4b5fd;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    padding: 0.6rem 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.btn-voltar:hover {
+    background: rgba(167, 139, 250, 0.15);
+    border-color: #a78bfa;
+    color: #fff;
+    transform: translateY(-2px);
+}

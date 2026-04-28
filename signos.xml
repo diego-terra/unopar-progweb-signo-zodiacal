@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<signos>
+    <signo>
+        <dataInicio>21/03</dataInicio>
+        <dataFim>20/04</dataFim>
+        <signoNome>Áries</signoNome>
+        <elemento>Fogo</elemento>
+        <planeta>Marte</planeta>
+        <descricao>Áries é o primeiro signo do zodíaco, representado pelo carneiro. Os nativos de Áries são conhecidos por sua energia, coragem e espírito pioneiro. São pessoas determinadas, corajosas e cheias de iniciativa, que adoram desafios e não têm medo de enfrentar obstáculos. Tendem a ser impulsivos e competitivos, mas também muito leais e generosos com aqueles que amam.</descricao>
+    </signo>
+    <signo>
+        <dataInicio>21/04</dataInicio>
+        <dataFim>20/05</dataFim>
+        <signoNome>Touro</signoNome>
+        <elemento>Terra</elemento>
+        <planeta>Vênus</planeta>
+        <descricao>Touro é o segundo signo do zodíaco, representado pelo touro. Os taurinos são conhecidos por sua estabilidade, determinação e amor pelo conforto e pelos prazeres da vida. São pessoas práticas, confiáveis e muito persistentes. Apreciam a beleza, a natureza e as boas coisas da vida. Podem ser teimosos, mas também são extremamente leais e dedicados.</descricao>
+    </signo>
+    <signo>
+        <dataInicio>21/05</dataInicio>
+        <dataFim>20/06</dataFim>
+        <signoNome>Gêmeos</signoNome>
+        <elemento>Ar</elemento>
+        <planeta>Mercúrio</planeta>
+        <descricao>Gêmeos é o terceiro signo do zodíaco, representado pelos gêmeos. Os geminianos são conhecidos por sua versatilidade, curiosidade e comunicação brilhante. São pessoas inteligentes, adaptáveis e sempre em busca de novas experiências e conhecimentos. Possuem uma personalidade dual e podem ser bastante voláteis, mas encantam a todos com seu carisma e humor.</descricao>
+    </signo>
+    <signo>
+        <dataInicio>21/06</dataInicio>
+        <dataFim>22/07</dataFim>
+        <signoNome>Câncer</signoNome>
+        <elemento>Água</elemento>
+        <planeta>Lua</planeta>
+        <descricao>Câncer é o quarto signo do zodíaco, representado pelo caranguejo. Os cancerianos são conhecidos por sua sensibilidade, intuição e amor pela família e pelo lar. São pessoas carinhosas, protetoras e muito empáticas. Tendem a ser emotivos e podem ser afetados facilmente pelas energias ao redor, mas compensam com uma lealdade e cuidado incomparáveis com quem amam.</descricao>
+    </signo>
+    <signo>
+        <dataInicio>23/07</dataInicio>
+        <dataFim>22/08</dataFim>
+        <signoNome>Leão</signoNome>
+        <elemento>Fogo</elemento>
+        <planeta>Sol</planeta>
+        <descricao>Leão é o quinto signo do zodíaco, representado pelo leão. Os leoninos são conhecidos por sua generosidade, criatividade e presença marcante. São pessoas carismáticas, corajosas e naturalmente líderes. Adoram ser o centro das atenções e têm um coração enorme. Podem ser orgulhosos, mas sua lealdade e proteção aos que amam são incomparáveis.</descricao>
+    </signo>
+    <signo>
+        <dataInicio>23/08</dataInicio>
+        <dataFim>22/09</dataFim>
+        <signoNome>Virgem</signoNome>
+        <elemento>Terra</elemento>
+        <planeta>Mercúrio</planeta>
+        <descricao>Virgem é o sexto signo do zodíaco, representado pela virgem. Os virginianos são conhecidos por sua meticulosidade, praticidade e senso crítico apurado. São pessoas analíticas, organizadas e perfeccionistas. Dedicam-se profundamente ao trabalho e ao serviço aos outros. Podem ser excessivamente críticos consigo mesmos, mas sua confiabilidade e inteligência são admiráveis.</descricao>
+    </signo>
+    <signo>
+        <dataInicio>23/09</dataInicio>
+        <dataFim>22/10</dataFim>
+        <signoNome>Libra</signoNome>
+        <elemento>Ar</elemento>
+        <planeta>Vênus</planeta>
+        <descricao>Libra é o sétimo signo do zodíaco, representado pela balança. Os librianos são conhecidos por seu senso de justiça, diplomacia e amor pela harmonia. São pessoas charmosas, sociáveis e muito apreciadoras das artes e da beleza. Buscam constantemente o equilíbrio em todas as áreas da vida e são excelentes mediadores de conflitos.</descricao>
+    </signo>
+    <signo>
+        <dataInicio>23/10</dataInicio>
+        <dataFim>21/11</dataFim>
+        <signoNome>Escorpião</signoNome>
+        <elemento>Água</elemento>
+        <planeta>Plutão</planeta>
+        <descricao>Escorpião é o oitavo signo do zodíaco, representado pelo escorpião. Os escorpianos são conhecidos por sua intensidade, determinação e profundidade emocional. São pessoas apaixonadas, perspicazes e muito determinadas. Possuem uma capacidade natural de investigar e descobrir a verdade. São extremamente leais, mas não esquecem facilmente uma traição.</descricao>
+    </signo>
+    <signo>
+        <dataInicio>22/11</dataInicio>
+        <dataFim>21/12</dataFim>
+        <signoNome>Sagitário</signoNome>
+        <elemento>Fogo</elemento>
+        <planeta>Júpiter</planeta>
+        <descricao>Sagitário é o nono signo do zodíaco, representado pelo arqueiro. Os sagitarianos são conhecidos por seu otimismo, aventura e amor pela liberdade. São pessoas filosóficas, entusiastas e sempre em busca de novos horizontes e conhecimentos. Adoram viajar e explorar novas culturas. São honestos e diretos, às vezes até de forma abrupta.</descricao>
+    </signo>
+    <signo>
+        <dataInicio>22/12</dataInicio>
+        <dataFim>19/01</dataFim>
+        <signoNome>Capricórnio</signoNome>
+        <elemento>Terra</elemento>
+        <planeta>Saturno</planeta>
+        <descricao>Capricórnio é o décimo signo do zodíaco, representado pela cabra. Os capricornianos são conhecidos por sua ambição, disciplina e senso de responsabilidade. São pessoas trabalhadoras, determinadas e muito práticas. Possuem uma grande capacidade de planejamento e persistência para alcançar seus objetivos. São confiáveis e leais, valorizando muito a tradição e a família.</descricao>
+    </signo>
+    <signo>
+        <dataInicio>20/01</dataInicio>
+        <dataFim>18/02</dataFim>
+        <signoNome>Aquário</signoNome>
+        <elemento>Ar</elemento>
+        <planeta>Urano</planeta>
+        <descricao>Aquário é o décimo primeiro signo do zodíaco, representado pelo homem que verte água. Os aquarianos são conhecidos por sua originalidade, independência e pensamento inovador. São pessoas humanitárias, progressistas e sempre à frente do seu tempo. Valorizam a amizade e a liberdade, sendo grandes defensores de causas sociais e da igualdade entre as pessoas.</descricao>
+    </signo>
+    <signo>
+        <dataInicio>19/02</dataInicio>
+        <dataFim>20/03</dataFim>
+        <signoNome>Peixes</signoNome>
+        <elemento>Água</elemento>
+        <planeta>Netuno</planeta>
+        <descricao>Peixes é o décimo segundo e último signo do zodíaco, representado por dois peixes. Os piscianos são conhecidos por sua sensibilidade, intuição e natureza compassiva. São pessoas criativas, empáticas e profundamente espirituais. Possuem uma imaginação rica e um grande talento artístico. São altruístas e sempre dispostos a ajudar os outros, absorvendo facilmente as emoções ao redor.</descricao>
+    </signo>
+</signos>
